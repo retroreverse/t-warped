@@ -37,3 +37,8 @@ Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `
     - Nothing reads the `unused_...` variables, and nothing calls the `unused_...` functions, `load_settings_file()`,
     - Field names of the TradeWars records in `TWARPED.H` are guesses from how T-Warped uses them, above all the
 
+
+## Release Notes (Patched / Dual-Platform)
+
+See [`RELEASE_NOTES.md`](./RELEASE_NOTES.md) for the full sysop changelog, bug fixes, and DOS/NT design choices.
+- **New Worldgroup 3.x NT Port:** Added Worldgroup 3.x NT build (`NTHTWARP.DLL`, 32,768 B) with `NTHTWARP.H` and `wg3_compat.c`.
