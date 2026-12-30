@@ -27,3 +27,13 @@ python3 build.py --target utils  # support utilities only
 ```
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
+
+## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
+
+> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
+
+- **Documented match-only forms, quirks & divergences (from original handoff/recovery docs):**
+  - *Not rebuilt:*
+    - Nothing reads the `unused_...` variables, and nothing calls the `unused_...` functions, `load_settings_file()`,
+    - Field names of the TradeWars records in `TWARPED.H` are guesses from how T-Warped uses them, above all the
+
