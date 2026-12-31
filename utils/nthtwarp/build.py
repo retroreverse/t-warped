@@ -15,12 +15,12 @@ from hashlib import sha256
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path.home().joinpath('agent/dedos')
+ROOT = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 OBJ, REF, OUT = HERE / 'obj', HERE / 'ref', HERE / 'out'
 VENDOR = Path.home().joinpath('Claude/ibw/bbs/software/MAJORBBS-WORLDGROUP')
 
-TC15 = Path.home().joinpath('agent/dedos/reconstructions/games/module-maint-utils/toolchain/TC15')
-BP70 = Path.home().joinpath('agent/dedos/reconstructions/games/module-maint-utils/toolchain/BP70')
+TC15 = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'reconstructions/games/module-maint-utils/toolchain/TC15'
+BP70 = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'reconstructions/games/module-maint-utils/toolchain/BP70'
 TP55 = ROOT / 'toolchains/tp55'
 KIT = ROOT / 'research/point-patches-fromtag/work/td/build/drive'
 BC31LIB = ROOT / 'reconstructions/games/return-to-zork-dos/toolchain/BC31/LIB'

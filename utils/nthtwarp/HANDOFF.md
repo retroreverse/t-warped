@@ -19,7 +19,7 @@ About one minute. Needs `dosbox-staging` (0.83.1 used) and `wine` (11.23 used).
 
 ## Reference archives (only read)
 
-Under `/home/retroreverse/Claude/ibw/bbs/software/MAJORBBS-WORLDGROUP/2 Modules/`. Nothing from a `_Cracks` folder is used.
+Under `<reference-archive-path> Modules/`. Nothing from a `_Cracks` folder is used.
 
 | EXE | archive ! member | file date |
 |---|---|---|
